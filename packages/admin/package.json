@@ -49,7 +49,7 @@
     "@tiptap/starter-kit": "catalog:",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "dompurify": "^3.3.2",
+    "dompurify": "^3.4.9",
     "marked": "^17.0.3",
     "react": "catalog:",
     "react-dom": "catalog:",
